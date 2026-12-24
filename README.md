@@ -37,7 +37,7 @@ alezz = {
 | [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions | [Arabic search demo](https://aalezz.github.io/demos/arabic-search/) |
 | [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays | [Live demo](https://aalezz.github.io/DentalDiagnosisAI/) |
 | [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers | [Live demo](https://aalezz.github.io/demos/churn/) |
-| [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.560** macro F1 on 568 held-out sentences (baseline: 0.214) | [Live demo](https://aalezz.github.io/demos/sentiment/) |
+| [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.691** macro F1 with RoBERTa on 568 held-out sentences (0.560 with the small model in the demo) | [Live demo](https://aalezz.github.io/demos/sentiment/) |
 
 </div>
 
@@ -83,6 +83,7 @@ alezz = {
 - Hybrid search with Arabic-aware BM25 and multilingual embeddings
 - Conversation memory in Redis, token streaming, and a check for invented citations
 - Tests, CI, Docker and Prometheus metrics
+- [Run it free in Colab](https://colab.research.google.com/github/Aalezz/rag-knowledge-assistant/blob/main/colab.ipynb), with a local model and no API key
 
 `Python` `FastAPI` `Claude API` `ChromaDB` `Redis` `React` `Docker`
 
@@ -106,6 +107,7 @@ alezz = {
 
 ### 🤖 [Suraya Research Team](https://github.com/Aalezz/suraya-research-team) — *Multi-Agent System*
 > Scout searches the web and lists its sources, Analyst critiques the findings, and Writer produces the report, live in the browser.
+- [Run it free in Colab](https://colab.research.google.com/github/Aalezz/suraya-research-team/blob/main/colab.ipynb), with a local model and no API key
 
 `Python` `FastAPI` `Claude API` `Web search` `SSE`
 
@@ -113,6 +115,7 @@ alezz = {
 
 ### 🎙️ [Suraya Voice Agent](https://github.com/Aalezz/suraya-voice-agent) — *Voice AI*
 > Listens, thinks and speaks in Arabic and English, with a wake word and memory across sessions.
+- [Run it free in Colab](https://colab.research.google.com/github/Aalezz/suraya-voice-agent/blob/main/colab.ipynb), with typed messages, a local model and no API key
 
 `Python` `Claude API` `Whisper` `ElevenLabs`
 
@@ -122,10 +125,10 @@ alezz = {
 
 | Project | Domain | Stack |
 |---------|--------|-------|
-| 🎓 [MentorX](https://github.com/Aalezz/MentorX), capstone, team of five | Study assistant that runs locally | Python, Ollama, Mistral 7B |
+| 🎓 [MentorX](https://github.com/Aalezz/MentorX), capstone, team of five | Study assistant that runs locally ([run it in Colab](https://colab.research.google.com/github/Aalezz/MentorX/blob/main/colab.ipynb)) | Python, Ollama, Gemma 3 |
 | 🚗 [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Damage detection and repair cost web app | YOLOv8, EfficientNetV2, FastAPI |
 | 🔧 [CodeT5 + LoRA](https://github.com/Aalezz/ine-Tuning-CodeT5-for-Python-Bug-Fixing-with-LoRA-and-Prompt-Tuning) | Python bug fixing | PyTorch, PEFT, CodeT5 |
-| 💬 [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | Sentiment per aspect of a review | scikit-learn, Gradio |
+| 💬 [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | Sentiment per aspect of a review | RoBERTa, scikit-learn, Gradio |
 
 <div align="center">
 
