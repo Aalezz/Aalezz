@@ -24,16 +24,15 @@
 
 ## 👤 About Me
 
-I'm an **AI Engineer** who believes the best way to understand intelligence is to build it — with hands-on experience designing and shipping real AI systems from scratch.
-
-I've built RAG pipelines, fine-tuned LLMs, computer vision models, voice AI agents, and multi-agent systems. I don't just study AI — I apply it to problems that matter.
+I build AI systems for Arabic and English: document assistants that cite their sources, voice and multi-agent assistants, and computer vision tools. I measure them on data they have not seen and publish the numbers, including the ones that are not good yet.
 
 ```python
 alezz = {
     "role"      : "AI Engineer & Founder",
     "project"   : "Suraya AI",
     "location"  : "Saudi Arabia 🇸🇦",
-    "education" : "B.Sc. AI Engineering — Bahçeşehir University, Istanbul",
+    "education" : ["Master's in AI & Robotics (in progress) — University of Jordan",
+                   "B.Sc. AI Engineering — Bahçeşehir University, Istanbul"],
     "languages" : ["Arabic 🇸🇦", "English 🇬🇧", "Turkish 🇹🇷"],
     "focus"     : ["LLMs", "RAG", "Computer Vision", "Multi-Agent Systems", "Voice AI"],
     "status"    : "✅ Open to opportunities"
@@ -42,8 +41,12 @@ alezz = {
 
 <div align="center">
 
-| 🚀 8+ AI Projects | 🎓 4+ Years in AI | 🏢 1 AI Startup Founded | 🌐 3 Languages |
-|:-:|:-:|:-:|:-:|
+| Project | Measured result |
+|:--|:--|
+| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions |
+| [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays |
+| [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers |
+| [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.560** macro F1 on 568 held-out sentences (baseline: 0.214) |
 
 </div>
 
@@ -84,42 +87,43 @@ alezz = {
 
 ## 🔨 Featured Projects
 
-### 🎙️ Suraya Voice Agent — *AI Agents · Voice AI*
-> A Python-based voice AI agent that listens, thinks, and speaks with emotional intelligence.
-- Wake word detection with Picovoice Porcupine ("Hey Suraya")
-- Real-time STT with `faster-whisper` + Claude-powered responses
-- Expressive TTS with emotion detection via ElevenLabs
-- Persistent memory across sessions
+### 📚 [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) — *Arabic RAG*
+> Answers questions about your documents in Arabic or English and cites the page and article.
+- Hybrid search with Arabic-aware BM25 and multilingual embeddings
+- Conversation memory in Redis, token streaming, and a check for invented citations
+- Tests, CI, Docker and Prometheus metrics
 
-`Python` `Claude API` `Whisper` `ElevenLabs` `Voice AI`
-
----
-
-### 🤖 Suraya Research Team — *Multi-Agent System*
-> 3 specialized AI agents collaborate in real-time to research any topic and produce a polished report.
-- **Scout** gathers raw facts · **Analyst** critiques · **Writer** produces the final report
-- Real-time streaming via Server-Sent Events — watch agents think live in the browser
-- FastAPI backend + custom dark-themed web UI
-
-`Python` `FastAPI` `Claude API` `Multi-Agent` `SSE Streaming`
+`Python` `FastAPI` `Claude API` `ChromaDB` `Redis` `React` `Docker`
 
 ---
 
-### 🎓 MentorX — *Personalized Learning Assistant*
-> Full-stack adaptive educational platform powered by LLMs.
-- AI analyzes student performance → generates custom quizzes and study plans
-- Multimodal summarization of PDFs, videos, audio, and presentations
+### 🦷 [DentalDiagnosisAI](https://aalezz.github.io/DentalDiagnosisAI/) — *Computer Vision · Live demo*
+> Finds 19 landmarks on an orthodontic X-ray and computes the standard measurements, entirely in the browser.
+- Two-stage U-Net, exported to ONNX, so the X-ray never leaves the user's computer
+- Flags the points it is unsure of. A research prototype, not a diagnostic device
 
-`LLMs` `Python` `RAG` `Multimodal AI`
+`PyTorch` `U-Net` `ONNX` `JavaScript`
 
 ---
 
-### 🏫 Lumiq AI — *Intelligent Learning Platform*
-> End-to-end full-stack AI system for students, teachers, and parents.
-- RAG system answering questions from uploaded course materials
-- Document ingestion: PDF, DOCX, TXT · AI quiz generation & tutoring
+### 📈 [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) — *MLOps*
+> Training, tracking, model registry, prediction API and drift check in one pipeline.
 
-`Python` `Flask` `MongoDB` `LLMs` `RAG`
+`scikit-learn` `MLflow` `FastAPI` `GitHub Actions`
+
+---
+
+### 🤖 [Suraya Research Team](https://github.com/Aalezz/suraya-research-team) — *Multi-Agent System*
+> Scout searches the web and lists its sources, Analyst critiques the findings, and Writer produces the report, live in the browser.
+
+`Python` `FastAPI` `Claude API` `Web search` `SSE`
+
+---
+
+### 🎙️ [Suraya Voice Agent](https://github.com/Aalezz/suraya-voice-agent) — *Voice AI*
+> Listens, thinks and speaks in Arabic and English, with a wake word and memory across sessions.
+
+`Python` `Claude API` `Whisper` `ElevenLabs`
 
 ---
 
@@ -127,11 +131,10 @@ alezz = {
 
 | Project | Domain | Stack |
 |---------|--------|-------|
-| 🦷 **DentalDiagnosisAI** | Computer Vision + Explainability | YOLOv8, EfficientNetV2, Grad-CAM, Gradio |
-| 🔧 **CodeT5 + LoRA** | Code Debugging | PyTorch, LoRA, HuggingFace, CodeT5 |
-| 💬 **AspectSentimentAI** | NLP · Sentiment | RoBERTa, HuggingFace, Multi-label |
-| 🚗 **VehicleDamageAI** | Computer Vision | YOLOv8, PyTorch |
-| 👤 **FaceRecognition AI** | Deep Learning | PyTorch, 100K face dataset |
+| 🎓 [MentorX](https://github.com/Aalezz/MentorX), capstone, team of five | Study assistant that runs locally | Python, Ollama, Mistral 7B |
+| 🚗 [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Damage detection and repair cost web app | YOLOv8, EfficientNetV2, FastAPI |
+| 🔧 [CodeT5 + LoRA](https://github.com/Aalezz/ine-Tuning-CodeT5-for-Python-Bug-Fixing-with-LoRA-and-Prompt-Tuning) | Python bug fixing | PyTorch, PEFT, CodeT5 |
+| 💬 [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | Sentiment per aspect of a review | scikit-learn, Gradio |
 
 <div align="center">
 
@@ -185,6 +188,5 @@ Open to **full-time AI engineering roles**, research collaborations, and startup
 
 *"If you're building something ambitious with AI — let's talk."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Aalezz&color=58a6ff&style=flat-square)
 
 </div>
