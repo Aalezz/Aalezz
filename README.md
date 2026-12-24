@@ -36,6 +36,7 @@ alezz = {
 |:--|:--|:--|
 | [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions | [Arabic search demo](https://aalezz.github.io/demos/arabic-search/) |
 | [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays | [Live demo](https://aalezz.github.io/DentalDiagnosisAI/) |
+| [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Severity right on **74%** of 248 test photos. Damaged parts: 0.455 mAP50 | [Live demo](https://aalezz.github.io/demos/car-damage/) |
 | [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers | [Live demo](https://aalezz.github.io/demos/churn/) |
 | [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.691** macro F1 with RoBERTa on 568 held-out sentences (0.560 with the small model in the demo) | [Live demo](https://aalezz.github.io/demos/sentiment/) |
 
@@ -126,7 +127,7 @@ alezz = {
 | Project | Domain | Stack |
 |---------|--------|-------|
 | 🎓 [MentorX](https://github.com/Aalezz/MentorX), capstone, team of five | Study assistant that runs locally ([run it in Colab](https://colab.research.google.com/github/Aalezz/MentorX/blob/main/colab.ipynb)) | Python, Ollama, Gemma 3 |
-| 🚗 [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Damage detection and repair cost web app | YOLOv8, EfficientNetV2, FastAPI |
+| 🚗 [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Damage detection and repair cost web app | YOLOv8, ConvNeXt, ONNX, FastAPI |
 | 🔧 [CodeT5 + LoRA](https://github.com/Aalezz/ine-Tuning-CodeT5-for-Python-Bug-Fixing-with-LoRA-and-Prompt-Tuning) | Python bug fixing | PyTorch, PEFT, CodeT5 |
 | 💬 [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | Sentiment per aspect of a review | RoBERTa, scikit-learn, Gradio |
 
