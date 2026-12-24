@@ -1,14 +1,5 @@
 <div align="center">
 
-```
- █████╗ ██╗     ███████╗███████╗███████╗
-██╔══██╗██║     ██╔════╝╚══███╔╝╚════██║
-███████║██║     █████╗    ███╔╝     ██╔╝
-██╔══██║██║     ██╔══╝   ███╔╝     ██╔╝
-██║  ██║███████╗███████╗███████╗   ██║
-╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝   ╚═╝
-```
-
 # Alezz Aldumaini
 
 **AI Engineer · Founder of [Suraya AI](https://aalezz.github.io/suraya-ai/) · Open to Opportunities**
@@ -41,12 +32,12 @@ alezz = {
 
 <div align="center">
 
-| Project | Measured result |
-|:--|:--|
-| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions |
-| [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays |
-| [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers |
-| [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.560** macro F1 on 568 held-out sentences (baseline: 0.214) |
+| Project | Measured result | Try it |
+|:--|:--|:--|
+| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions | [Arabic search demo](https://aalezz.github.io/demos/arabic-search/) |
+| [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays | [Live demo](https://aalezz.github.io/DentalDiagnosisAI/) |
+| [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers | [Live demo](https://aalezz.github.io/demos/churn/) |
+| [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.560** macro F1 on 568 held-out sentences (baseline: 0.214) | [Live demo](https://aalezz.github.io/demos/sentiment/) |
 
 </div>
 
@@ -144,18 +135,6 @@ alezz = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Alezz's GitHub stats](https://github-readme-stats.vercel.app/api?username=Aalezz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aalezz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
-
-</div>
-
----
-
 ## 🎓 Education & Certifications
 
 **B.Sc. Artificial Intelligence Engineering** · Bahçeşehir University, Istanbul *(2021 – 2026)*
@@ -187,6 +166,5 @@ Open to **full-time AI engineering roles**, research collaborations, and startup
 [![Suraya AI](https://img.shields.io/badge/🏢_Suraya_AI-6C63FF?style=for-the-badge)](https://aalezz.github.io/suraya-ai/)
 
 *"If you're building something ambitious with AI — let's talk."*
-
 
 </div>
