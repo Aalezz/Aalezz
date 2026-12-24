@@ -31,7 +31,7 @@ alezz = {
     "role"      : "AI Engineer & Founder",
     "project"   : "Suraya AI",
     "location"  : "Saudi Arabia 🇸🇦",
-    "education" : ["M.Sc. AI & Robotics (in progress) — University of Jordan",
+    "education" : ["Master's in AI & Robotics (in progress) — University of Jordan",
                    "B.Sc. AI Engineering — Bahçeşehir University, Istanbul"],
     "languages" : ["Arabic 🇸🇦", "English 🇬🇧", "Turkish 🇹🇷"],
     "focus"     : ["LLMs", "RAG", "Computer Vision", "Multi-Agent Systems", "Voice AI"],
