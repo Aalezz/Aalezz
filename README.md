@@ -34,7 +34,7 @@ alezz = {
 
 | Project | Measured result | Try it |
 |:--|:--|:--|
-| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions | [Arabic search demo](https://aalezz.github.io/demos/arabic-search/) |
+| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions | [Code](https://github.com/Aalezz/rag-knowledge-assistant) |
 | [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays | [Live demo](https://aalezz.github.io/DentalDiagnosisAI/) |
 | [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Severity right on **74%** of 248 test photos. Damaged parts: 0.455 mAP50 | [Live demo](https://aalezz.github.io/demos/car-damage/) |
 | [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers | [Live demo](https://aalezz.github.io/demos/churn/) |
