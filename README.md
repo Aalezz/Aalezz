@@ -34,10 +34,10 @@ alezz = {
 
 | Project | Measured result | Try it |
 |:--|:--|:--|
-| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Right passage in the top 5 for **92.2%** of 10,414 Arabic questions | [Code](https://github.com/Aalezz/rag-knowledge-assistant) |
+| [AI Knowledge Assistant](https://github.com/Aalezz/rag-knowledge-assistant) | Saudi Labor Law app: right article first for **81%** of 77 new test questions (ordinary search 49%) | [Live app](https://aalezz.github.io/demos/labor-law/) |
 | [DentalDiagnosisAI](https://github.com/Aalezz/DentalDiagnosisAI) | **2.26 mm** mean landmark error on 100 unseen X-rays | [Live demo](https://aalezz.github.io/DentalDiagnosisAI/) |
 | [VehicleDamageAI](https://github.com/Aalezz/VehicleDamageAI) | Severity right on **74%** of 248 test photos. Damaged parts: 0.455 mAP50 | [Live demo](https://aalezz.github.io/demos/car-damage/) |
-| [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | **0.847** ROC AUC on 1,409 held-out customers | [Live demo](https://aalezz.github.io/demos/churn/) |
+| [Customer Churn](https://github.com/Aalezz/mlops-Customer-Churn-Prediction) | Expected 375 of 1,409 unseen customers to leave, **374 did** (ROC AUC 0.847) | [Live app](https://aalezz.github.io/demos/churn/) |
 | [AspectSentimentAI](https://github.com/Aalezz/AspectSentimentAI-) | **0.691** macro F1 with RoBERTa on 568 held-out sentences (0.560 with the small model in the demo) | [Live demo](https://aalezz.github.io/demos/sentiment/) |
 
 </div>
